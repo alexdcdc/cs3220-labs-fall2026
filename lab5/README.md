@@ -42,7 +42,8 @@ You will use Vivado and Vitis HLS 2022.2 in this lab. **We highly recommend usin
 
 ### Transferring Files to/from the Remote Desktop
 After setting up the Interactive Desktop, go to "My Interactive Sessions" in the PACE ICE dashboard (or use [this link](https://ondemand-ice.pace.gatech.edu/pun/sys/dashboard/batch_connect/sessions)). Your Interactive Desktop session should be running and its information should be displayed in a rectangular card. Click the sequence of characters after "Session ID," which should open up an online file explorer in a new tab. Click "Home Directory" on the left to navigate to the home directory of your remote file system. Here, you will be able to upload files to and download files from the PACE ICE Cluster.
-!!! link images here
+<img src="figs/session_id.png" alt="Screenshot of the PACE ICE dashboard, with the dash-separated string of characters after Session ID boxed in red.">
+
 
 Click Session ID in step 4 of the above document, then  (e.g., upload your Verilog files and download the generated bitstream).
 
@@ -51,8 +52,8 @@ Click Session ID in step 4 of the above document, then  (e.g., upload your Veril
 
 Use the instructions linked [here](https://docs.google.com/document/d/1Vgq4hqg2PBhlwCA1yLPD7siiIVJK4tD1NS8vMTlKJ7w/edit?usp=sharing) to access the PYNQ Board.
  
-[!NOTE]
-Environment setup may take some time. Please be patient. Remember, the availability of Pynq boards is limited; ensure your remote session does not exceed 2 hours.
+> [!NOTE]
+> Environment setup may take some time. Please be patient. Remember, the availability of Pynq boards is limited; ensure your remote session does not exceed 2 hours.
 
 ## Task 1: Deploy your RISC-V CPU on the PYNQ Board
 
