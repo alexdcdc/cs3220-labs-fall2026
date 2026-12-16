@@ -47,7 +47,7 @@ After setting up the Interactive Desktop, go to "My Interactive Sessions" in the
 Click Session ID in step 4 of the above document, then  (e.g., upload your Verilog files and download the generated bitstream).
 
 
-### Accessing the Pynq Board
+### Accessing the PYNQ Board
 
 Use the instructions linked [here](https://docs.google.com/document/d/1Vgq4hqg2PBhlwCA1yLPD7siiIVJK4tD1NS8vMTlKJ7w/edit?usp=sharing) to access the PYNQ Board.
  
