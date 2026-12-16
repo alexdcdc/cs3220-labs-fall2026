@@ -238,7 +238,7 @@ The bitstream generation process for the revised RISC-V design mirrors that of S
 
 Generate a **new, matching** `.bit`, `.hwh`, and `.tcl` set for the updated design, using a common base name (for example, `riscv2.bit`, `riscv2.hwh`, and `riscv2.tcl`). Follow the same [PYNQ Board Access Guide](https://docs.google.com/document/d/1Vgq4hqg2PBhlwCA1yLPD7siiIVJK4tD1NS8vMTlKJ7w/edit?tab=t.0) and choose **either** Jupyter with [riscv_test2.ipynb](riscv_test2.ipynb) or SSH/Python with [riscv_test2.py](riscv_test2.py), as described in Part 1. Run your test from the directory containing the matching overlay files.
 
-### Step-4: Dispatch Instructions and Verify Your Student ID Digit
+### Step 4: Dispatch Instructions and Verify Your Student ID Digit
 
 Write one or more valid RISC-V instructions through your new AXI-Lite instruction input so that **register `x10` (`out2`) equals the last decimal digit of your own GT Student ID**. You may use **any supported instruction or instruction sequence** that achieves the required result. Use this [online RISC-V assembler](https://riscvasm.lucasteske.dev/#) if needed to convert assembly to machine code.
 
@@ -250,14 +250,14 @@ Modify the provided test notebook or Python script to write your instruction(s) 
 
 Submit **one ZIP for each part** to its corresponding Canvas assignment. The same PYNQ verification methods (Jupyter or SSH/Python) are accepted for both parts.
 
-**Part 1 — In-Class (100 points):**
+**Part 1 — In Class (100 points):**
 
 1. **One screenshot** showing the complete Vivado Block Design and its connections.
 2. The three matching overlay files: `.bit`, `.hwh`, and `.tcl`.
 3. **One screenshot** of the actual PYNQ Jupyter notebook or terminal output showing `out1` and `out2`.
 4. A **brief explanation** of the observed cycle count and register `x10` results.
 
-**Part 2 — Take-Home (100 points):**
+**Part 2 — Take Home (100 points):**
 
 1. **One screenshot** showing the complete **updated** Vivado Block Design, including the new instruction input connection.
 2. The three matching **updated** overlay files: `.bit`, `.hwh`, and `.tcl`.
