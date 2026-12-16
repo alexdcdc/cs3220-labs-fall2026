@@ -139,7 +139,7 @@ Create a Vivado project and a block diagram. Import the IP repository (communica
 12. In the diagram, use the mouse to draw a connection between the out1 port of the pipeline and the in1 port of the comm component.
 13. Do the same for the out2 and in2 port.
 
-#### [5] Add Zynq PS Module
+#### [3] Add Zynq PS Module
 
 The procedure for adding the Zynq PS module is the same as adding the "comm" IP into the block diagram. Go through the same process as above, but search "zynq" instead of "comm". The PS stands for "Processing System," which is where you run the Jupyter notebook that communicates with the RISC-V processor through AXI-Lite.
 
@@ -171,23 +171,23 @@ A detailed table of the required connections is shown below. If your design is n
 | `pipeline_0` | `out1[31:0]` | `comm_0` | `in1[31:0]` |
 | `pipeline_0` | `out2[31:0]` | `comm_0` | `in2[31:0]` | 
 
-#### [3] Create HDL wrapper 
+#### [4] Create HDL wrapper 
 
 Go to the “Sources” panel and right click on your block design (named "design_1"), then click on “Create HDL wrapper”. Click on then “Let Vivado manage wrapper and auto-update” option, then click “OK”. 
 
 Set the design wrapper (named "design_1_wrapper") as the *top module* by right clicking it in the "Sources" panel, then clicking "Set as Top." 
 
-#### [4] Synthesize/implementation/generate bitstreams
+#### [5] Synthesize/implementation/generate bitstreams
 
 Go to the "Flow Navigator" panel and click "Generate Bitstream," then click "Yes" when prompted. This will generate the bitstream file.
 
 Bitstream generation takes around 10 mins. Opening the "Design Runs" panel in the bottom of the screen, will allow you to see the progress.
 
-#### [5] Export the bitstream
+#### [6] Export the bitstream
 
 In the top left, hover over File, then Export, then click Export bitstream. If you choose a custom location for export, make sure to remember it for future reference.
 
-#### [6] Prepare the files
+#### [7] Prepare the files
 
 Copy the following files from your Vivado project folder to the same folder:
 + `[proj_name].runs/impl_1/design_1_wrapper.bit`, or where you exported the bitstream in step [9].
@@ -227,7 +227,7 @@ In Part 1, you learned to add output ports to your RISC-V processor and read val
 
 ### Step 1: Revise Your Code
 
-Similar to Step 2 in Part 1, you will begin by adding a 32-bit input port to [pipeline.v](pipeline.v). Give it a reasonable name, for example `in1`. Next, assign this input value to `inst_FE` in [fe_stage.v](fe_stage.v). This allows the processor to read data from this input port and parse it as instructions.
+Similar to Step 2 in Part 1, you will begin by adding a 32-bit input port to [pipeline.v](pipeline.v). Give it a reasonable name such as `in1`. Next, assign this input value to `inst_FE` in [fe_stage.v](fe_stage.v). This allows the processor to read data from this input port and parse it as instructions.
 
 ### Step 2: Bitstream Generation
 
