@@ -36,8 +36,8 @@ This lab deals with many topics that we have covered in previous labs and additi
 
 You will use Vivado and Vitis HLS 2022.2 in this lab. **We highly recommend using the Interactive Desktop on PACE ICE, where all the necessary toolchains are pre-installed.** You can access PACE ICE by following the instructions at [this link](https://docs.google.com/document/d/1_1TUXBpvabmKU22H2CNZOGCGa-sgre33HpsFtOXev1k/edit?usp=sharing). If you need to complete this project locally, you can download both pieces of software using the AMD Unified Installer 2022.2 at [this link](https://www.amd.com/en/support/downloads/adaptive-socs-and-fpgas/development-tools/2022-2.html).  The Vitis Core Development kit contains both Vivado and Vitis HLS.
 
-[!WARNING]
-The rest of this lab will assume that you are using the Interactive Desktop. If you are working on the project locally and run into issues, please ask a TA for help (in class or during office hours).
+> [!WARNING]
+> The rest of this lab will assume that you are using the Interactive Desktop. If you are working on the project locally and run into issues, please ask a TA for help (in class or during office hours).
 
 
 ### Transferring Files to/from the Remote Desktop
