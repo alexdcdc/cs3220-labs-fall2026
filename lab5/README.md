@@ -30,7 +30,7 @@ This lab deals with many topics that we have covered in previous labs and additi
 + **Vitis HLS:** Software used to convert C/C++ functions into hardware descriptions (e.g., Verilog)
 + **Bitstream:** A file that can be sent to an FPGA telling it how to configure itself to create a specific hardware design.
 
-## Task 0: Environment Setup
+## Part 0: Environment Setup
 
 ### Interactive Desktop for Vivado and Vitis
 
@@ -44,18 +44,14 @@ You will use Vivado and Vitis HLS 2022.2 in this lab. **We highly recommend usin
 After setting up the Interactive Desktop, go to "My Interactive Sessions" in the PACE ICE dashboard (or use [this link](https://ondemand-ice.pace.gatech.edu/pun/sys/dashboard/batch_connect/sessions)). Your Interactive Desktop session should be running and its information should be displayed in a rectangular card. Click the sequence of characters after "Session ID," which should open up an online file explorer in a new tab. Click "Home Directory" on the left to navigate to the home directory of your remote file system. Here, you will be able to upload files to and download files from the PACE ICE Cluster.
 <img src="figs/session_id.png" alt="Screenshot of the PACE ICE dashboard, with the dash-separated string of characters after Session ID boxed in red.">
 
-
-Click Session ID in step 4 of the above document, then  (e.g., upload your Verilog files and download the generated bitstream).
-
-
 ### Accessing the PYNQ Board
 
 Use the instructions linked [here](https://docs.google.com/document/d/1Vgq4hqg2PBhlwCA1yLPD7siiIVJK4tD1NS8vMTlKJ7w/edit?usp=sharing) to access the PYNQ Board.
  
 > [!NOTE]
-> Environment setup may take some time. Please be patient. Remember, the availability of Pynq boards is limited; ensure your remote session does not exceed 2 hours.
+> Environment setup may take some time. Please be patient. Remember, the availability of PYNQ boards is limited; ensure your remote session does not exceed 2 hours.
 
-## Task 1: Deploy your RISC-V CPU on the PYNQ Board
+## Part 1: Deploy your RISC-V CPU on the PYNQ Board
 
 In this task, you will deploy your RISC-V processor on a PYNQ board. In particular, the PYNQ board contains an FPGA that we will be programming with the processor design you developed in Verilog. You will be able to communicate with the board through AXI-Lite ports either using a Jupyter notebook or using SSH and a Python script.
 
@@ -191,7 +187,7 @@ In the top left, hover over File, then Export, then click Export bitstream. If y
 #### [7] Prepare the files
 
 Copy the following files from your Vivado project folder to the same folder:
-+ `[proj_name].runs/impl_1/design_1_wrapper.bit`, or where you exported the bitstream in step [9].
++ `[proj_name].runs/impl_1/design_1_wrapper.bit`, or where you exported the bitstream in step [6].
 + `[proj_name].runs/impl_1/design_1_wrapper.tcl`
 + `[proj_name].gen/sources_1/bd/design_1/hw_handoff/design_1.hwh.`
 
@@ -199,7 +195,7 @@ The name and path may be different if you used a different block design name. Al
 
 Make sure you rename all three files to share the same base name (e.g. riscv.bit, riscv.tcl, riscv.hwh).
 
-### Step-3: Deploy and Verify on the Pynq Board
+### Step-3: Deploy and Verify on the PYNQ Board
 
 Follow the current [CS3220 PYNQ Board Access Guide](https://docs.google.com/document/d/1Vgq4hqg2PBhlwCA1yLPD7siiIVJK4tD1NS8vMTlKJ7w/edit?tab=t.0). Choose either of the methods below; option A is recommended:
 
@@ -219,7 +215,7 @@ Transfer the matching `.bit`, `.hwh`, `.tcl`, and [riscv_test.py](riscv_test.py)
 
 **Verification:** In the provided design, offset `0x20` reads `out1` (cycle count) and `0x30` reads `out2` (register `x10`). `out1` should change as cycles advance; `out2` shows the current value stored in `x10`. Capture **one screenshot** of the actual notebook or terminal output and briefly explain the observed values. The Student ID last-digit requirement applies to **Part 2**, not Part 1.
 
-## Task 2: Dispatch Instructions to Your Processor with AXI Lite
+## Part 2: Dispatch Instructions to Your Processor with AXI-Lite
 
 In Part 1, you learned to add output ports to your RISC-V processor and read values using AXI-Lite. Real-world applications often require both reading outputs and sending inputs to the processor. In Part 2, you will:
 
@@ -234,7 +230,7 @@ Similar to Step 2 in Part 1, you will begin by adding a 32-bit input port to [pi
 
 The bitstream generation process for the revised RISC-V design mirrors that of Step 2 in Part 1. The only difference is that you now need to connect the newly added input port to the communication adapter.
 
-### Step 3: Deploy and Verify on the Pynq Board
+### Step 3: Deploy and Verify on the PYNQ Board
 
 Generate a **new, matching** `.bit`, `.hwh`, and `.tcl` set for the updated design, using a common base name (for example, `riscv2.bit`, `riscv2.hwh`, and `riscv2.tcl`). Follow the same [PYNQ Board Access Guide](https://docs.google.com/document/d/1Vgq4hqg2PBhlwCA1yLPD7siiIVJK4tD1NS8vMTlKJ7w/edit?tab=t.0) and choose **either** Jupyter with [riscv_test2.ipynb](riscv_test2.ipynb) or SSH/Python with [riscv_test2.py](riscv_test2.py), as described in Part 1. Run your test from the directory containing the matching overlay files.
 
